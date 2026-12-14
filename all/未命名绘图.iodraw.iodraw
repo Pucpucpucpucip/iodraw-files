@@ -51,11 +51,14 @@
         <mxCell id="q9tI5BZxOSu5bVF7nAfR-2" value="构建构型空间与约束条件" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="160" y="680" width="120" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="q9tI5BZxOSu5bVF7nAfR-3" value="构型空间采样搜索" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+        <mxCell id="q9tI5BZxOSu5bVF7nAfR-3" value="利用RTT在构型空间采样搜索" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="160" y="760" width="120" height="40" as="geometry" />
         </mxCell>
         <mxCell id="q9tI5BZxOSu5bVF7nAfR-8" value="推导构型参数与末端位姿之间的正运动学关系" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="160" y="590" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="q9tI5BZxOSu5bVF7nAfR-9" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="180" y="700" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
