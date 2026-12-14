@@ -57,9 +57,6 @@
         <mxCell id="q9tI5BZxOSu5bVF7nAfR-8" value="推导构型参数与末端位姿之间的正运动学关系" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="160" y="590" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="q9tI5BZxOSu5bVF7nAfR-10" value="得到候选构型路径是否满足约束条件" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry y="930" width="120" height="40" as="geometry" />
-        </mxCell>
         <mxCell id="q9tI5BZxOSu5bVF7nAfR-14" value="计算末端位置和姿态误差" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="160" y="1000" width="120" height="40" as="geometry" />
         </mxCell>
