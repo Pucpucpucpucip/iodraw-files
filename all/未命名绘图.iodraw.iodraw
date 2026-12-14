@@ -67,7 +67,7 @@
           <mxGeometry x="160" y="920" width="120" height="40" as="geometry" />
         </mxCell>
         <mxCell id="q9tI5BZxOSu5bVF7nAfR-16" value="得到候选构型路径是否满足约束条件" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="150" y="810" width="140" height="100" as="geometry" />
+          <mxGeometry x="150" y="810" width="110" height="100" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
