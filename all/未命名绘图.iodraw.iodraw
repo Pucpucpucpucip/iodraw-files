@@ -54,6 +54,11 @@
         <mxCell id="q9tI5BZxOSu5bVF7nAfR-3" value="构型空间采样搜索" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="160" y="760" width="120" height="40" as="geometry" />
         </mxCell>
+        <mxCell id="q9tI5BZxOSu5bVF7nAfR-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="q9tI5BZxOSu5bVF7nAfR-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="330" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="q9tI5BZxOSu5bVF7nAfR-4" value="推导构型参数与末端位姿之间的正运动学关系" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="160" y="600" width="120" height="40" as="geometry" />
         </mxCell>
