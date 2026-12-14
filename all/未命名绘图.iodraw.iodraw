@@ -90,8 +90,8 @@
         <mxCell id="q9tI5BZxOSu5bVF7nAfR-19" value="舍弃路径" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="330" y="840" width="120" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="q9tI5BZxOSu5bVF7nAfR-37" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="190" y="830" width="60" height="30" as="geometry" />
+        <mxCell id="q9tI5BZxOSu5bVF7nAfR-37" value="No" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="280" y="830" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
