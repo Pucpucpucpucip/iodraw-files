@@ -69,7 +69,7 @@
         <mxCell id="q9tI5BZxOSu5bVF7nAfR-8" value="推导构型参数与末端位姿之间的正运动学关系" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="160" y="590" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="q9tI5BZxOSu5bVF7nAfR-14" value="计算末端位置和姿态误差，" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+        <mxCell id="q9tI5BZxOSu5bVF7nAfR-14" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="160" y="1000" width="120" height="40" as="geometry" />
         </mxCell>
         <mxCell id="q9tI5BZxOSu5bVF7nAfR-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="q9tI5BZxOSu5bVF7nAfR-15" target="q9tI5BZxOSu5bVF7nAfR-14">
@@ -96,7 +96,7 @@
         <mxCell id="q9tI5BZxOSu5bVF7nAfR-38" value="Yes" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="220" y="890" width="60" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="q9tI5BZxOSu5bVF7nAfR-39" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+        <mxCell id="q9tI5BZxOSu5bVF7nAfR-39" value="计算末端位置和姿态误差，" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="160" y="1080" width="120" height="40" as="geometry" />
         </mxCell>
       </root>
