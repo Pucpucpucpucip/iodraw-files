@@ -51,6 +51,9 @@
         <mxCell id="q9tI5BZxOSu5bVF7nAfR-1" value="建立PCC的运动学模型建模" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="160" y="520" width="120" height="40" as="geometry" />
         </mxCell>
+        <mxCell id="q9tI5BZxOSu5bVF7nAfR-31" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="q9tI5BZxOSu5bVF7nAfR-2" target="q9tI5BZxOSu5bVF7nAfR-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="q9tI5BZxOSu5bVF7nAfR-2" value="构建构型空间与约束条件" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="160" y="680" width="120" height="40" as="geometry" />
         </mxCell>
@@ -67,7 +70,7 @@
           <mxGeometry x="160" y="1000" width="120" height="40" as="geometry" />
         </mxCell>
         <mxCell id="q9tI5BZxOSu5bVF7nAfR-15" value="通过正运动学计算末端实际路径" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="160" y="920" width="120" height="40" as="geometry" />
+          <mxGeometry x="30" y="980" width="120" height="40" as="geometry" />
         </mxCell>
         <mxCell id="q9tI5BZxOSu5bVF7nAfR-21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="q9tI5BZxOSu5bVF7nAfR-16" target="q9tI5BZxOSu5bVF7nAfR-19">
           <mxGeometry relative="1" as="geometry" />
