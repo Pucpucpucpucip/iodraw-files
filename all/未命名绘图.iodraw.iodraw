@@ -69,7 +69,7 @@
         <mxCell id="q9tI5BZxOSu5bVF7nAfR-16" value="候选路径是否满足约束条件" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="140" y="820" width="160" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="q9tI5BZxOSu5bVF7nAfR-19" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+        <mxCell id="q9tI5BZxOSu5bVF7nAfR-19" value="舍弃路径" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="330" y="840" width="120" height="40" as="geometry" />
         </mxCell>
       </root>
